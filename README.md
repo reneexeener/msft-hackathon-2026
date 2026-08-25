@@ -1,5 +1,7 @@
 # Microsoft Hackathon 2026
 
+## Quick link: https://gh.io/msft-hackathon-2026
+
 ### Challenge: Collaboration using GitHub Planning & Tracking Tools in the Agentic Age
 
 Welcome! 👋 This repository is the home base for **one of the three hackathon challenges**. It's where
